@@ -23,4 +23,6 @@ class Plan extends Model
     {
         return $this->hasMany(Membership::class);
     }
+
+
 }
