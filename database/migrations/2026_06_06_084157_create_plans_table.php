@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('title');
             $table->decimal('price', 10, 2);
             $table->integer('duration');
-            $table->string('resolution');
+            $table->enum('resolution',['720p','1080p','4K']);
             $table->integer('max_devices');
             $table->timestamps();
         });
