@@ -7,5 +7,9 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+Route::get('/home', function () {
+    return view('welcome');
+})->middleware('auth')->name('home');
+
 Route::get('subscribe/plans',[SubscribeController::class, 'showPlans'])->name('subscribe.plans');
 Route::get('subscribe/plan/{plan}',[SubscribeController::class, 'checkoutPlan'])->name('subscribe.checkout');
